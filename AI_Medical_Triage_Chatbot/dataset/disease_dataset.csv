@@ -1,0 +1,8 @@
+fever,cough,headache,chest_pain,disease
+1,1,1,0,Flu
+1,1,0,0,Common Cold
+1,0,1,0,Viral Fever
+0,0,0,1,Heart Disease
+1,1,1,1,Severe Infection
+0,1,0,0,Bronchitis
+1,0,0,0,Fever
